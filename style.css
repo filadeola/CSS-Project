@@ -1,0 +1,123 @@
+body{
+    font-family: 'Roboto', sans-serif;
+    background-color: #dbeafe; /* Light blue background */
+    margin: 0;
+}
+
+/* Navbar */
+
+.navbar{
+    background-color: navy;
+    padding: 15px;
+}
+
+.menu{
+    list-style-type: none;
+    padding: 0;
+}
+
+.item{
+    display: inline;
+    margin-right: 20px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+/* Navbar hover colors */
+
+.item a:hover{
+    color: gold;
+}
+
+/* Home Section */
+
+.home{
+    text-align: center;
+    padding: 40px;
+}
+
+.title{
+    color: purple;
+}
+
+.title:hover{
+    color: crimson;
+}
+
+.text{
+    font-size: 18px;
+    color: darkblue;
+}
+
+.text:hover{
+    color: green;
+}
+
+/* About Section */
+
+.about{
+    margin: 20px;
+}
+
+.about h2{
+    color: teal;
+}
+
+.about h2:hover{
+    color: orange;
+}
+
+.about p{
+    color: #444;
+}
+
+.about p:hover{
+    color: deeppink;
+}
+
+/* Projects Section */
+
+.projects{
+    margin: 20px;
+}
+
+.projects h2{
+    color: darkred;
+}
+
+.projects h2:hover{
+    color: limegreen;
+}
+
+.projects p{
+    color: navy;
+}
+
+.projects p:hover{
+    color: red;
+}
+
+/* Contact Section */
+
+.contact{
+    margin: 20px;
+}
+
+.contact h2{
+    color: brown;
+}
+
+.contact h2:hover{
+    color: blue;
+}
+
+.contact p{
+    color: black;
+}
+
+.contact p:hover{
+    color: purple;
+}
